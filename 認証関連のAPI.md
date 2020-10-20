@@ -6,5 +6,5 @@ http://localhost/api/login?email=aaasssssssssssatest@ddd.scom&password=aaaaaaaaa
 
 ログアウト
 http://localhost/api/logout
-トークンヘッダーにつけて
+トークンをヘッダーにつけて
 
