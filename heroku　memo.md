@@ -4,3 +4,6 @@ Mixed Content: The page at 'https://intern-review.herokuapp.com/' was loaded ove
 httpでAPI読んでるからだめかも
 https://qiita.com/ProjectEuropa/items/db71aa5658333abf967f
 https://qiita.com/fujiab/items/ca79dabad06bbd75ba39
+
+
+URL的にやっぱり違うかも
