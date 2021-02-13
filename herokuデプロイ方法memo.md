@@ -18,4 +18,4 @@ https://qiita.com/fujiab/items/ca79dabad06bbd75ba39
 >
 >`$ git push heroku <現在いるブランチ名>:master`
 
-
+## asset配下のやつらがビルドされてないのが原因？？？
