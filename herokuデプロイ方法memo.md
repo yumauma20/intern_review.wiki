@@ -7,6 +7,8 @@ intern-review.herokuapp.com/:1 Mixed Content: The page at 'https://intern-review
 
 ~httpでAPI読んでるからだめかも~
 
+URL的にやっぱり違うかも
+
 ## 参考記事
 https://qiita.com/ProjectEuropa/items/db71aa5658333abf967f
 
@@ -17,4 +19,3 @@ https://qiita.com/fujiab/items/ca79dabad06bbd75ba39
 >`$ git push heroku <現在いるブランチ名>:master`
 
 
-URL的にやっぱり違うかも
