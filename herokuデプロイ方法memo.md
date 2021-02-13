@@ -50,3 +50,4 @@ Error: ENOENT: no such file or directory, open '/var/www/resources/js/asset/prof
 - エラー発生位置的にassetあたりがあやしい
 https://qiita.com/e_tyubo/items/c25df0c545b1af8494c7 
 
+###　とりあえずmasterブランチは本番運営したいから、デプロイ系のやつやる時は今後はmasterをいじっていく
