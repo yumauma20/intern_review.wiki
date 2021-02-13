@@ -1,6 +1,11 @@
-#herokuデプロイ方法
+# herokuデプロイ方法
 
-Mixed Content: The page at 'https://intern-review.herokuapp.com/' was loaded over HTTPS, but requested an insecure script 'http://intern-review.herokuapp.com/js/app.js'. This request has been blocked; the content must be served over HTTPS.
+- エラー文
+>Mixed Content: The page at 'https://intern-review.herokuapp.com/' was loaded over HTTPS, but requested an insecure script 'http://intern-review.herokuapp.com/js/app.js'. This request has been blocked; the content must be served over HTTPS.
+intern-review.herokuapp.com/:11 Mixed Content: The page at 'https://intern-review.herokuapp.com/' was loaded over HTTPS, but requested an insecure stylesheet 'http://intern-review.herokuapp.com/css/app.css'. This request has been blocked; the content must be served over HTTPS.
+intern-review.herokuapp.com/:1 Mixed Content: The page at 'https://intern-review.herokuapp.com/' was loaded over HTTPS, but requested an >insecure stylesheet 'http://intern-review.herokuapp.com/css/app.css'. This request has been blocked; the content must be served over HTTPS.
+
+
 
 httpでAPI読んでるからだめかも
 https://qiita.com/ProjectEuropa/items/db71aa5658333abf967f
