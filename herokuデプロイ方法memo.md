@@ -46,6 +46,7 @@ Error: ENOENT: no such file or directory, open '/var/www/resources/js/asset/prof
  @ ./resources/js/app.js
 >@ multi ./resources/js/app.js ./resources/sass/app.scss
 
-### これか？
+### これか？　
+- エラー発生位置的にassetあたりがあやしい
 https://qiita.com/e_tyubo/items/c25df0c545b1af8494c7 
 
